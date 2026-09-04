@@ -1,0 +1,6 @@
+{
+  "name": "Building Facade Elevation Studio",
+  "description": "Multi-floor building facade elevation design replicating the first floor template across all upper levels with 2026 warm palette, material specifications, and interactive lighting simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
